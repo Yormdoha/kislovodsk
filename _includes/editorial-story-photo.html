@@ -1,0 +1,23 @@
+{% assign photo = include.photo %}
+{% assign orientation = "portrait" %}
+{% assign ratio = photo.width | times: 1.0 | divided_by: photo.height %}
+{% if photo.width > photo.height %}
+  {% assign orientation = "landscape" %}
+{% endif %}
+<figure class="story-photo-figure {{ include.figure_class }} story-photo-figure--{{ orientation }}" style="--photo-ratio: {{ photo.width }} / {{ photo.height }}; --ratio-num: {{ ratio }};">
+  <a class="story-photo" href="{{ photo.full | relative_url | escape }}"
+     data-pswp-width="{{ photo.width }}"
+     data-pswp-height="{{ photo.height }}"
+     data-caption="{{ include.caption | default: '' | escape }}"
+     aria-label="Открыть фотографию в полном размере">
+    <img src="{{ photo.thumb | relative_url | escape }}"
+         alt="{{ include.alt | default: photo.name | escape }}"
+         width="{{ photo.width }}"
+         height="{{ photo.height }}"
+         loading="{{ include.loading | default: 'lazy' }}"
+         decoding="async"{% if include.priority %} fetchpriority="{{ include.priority }}"{% endif %}>
+  </a>
+  {% if include.caption %}
+    <figcaption class="story-photo-caption">{{ include.caption }}</figcaption>
+  {% endif %}
+</figure>

@@ -1,0 +1,26 @@
+# Jekyll output and caches
+_site/
+.jekyll-cache/
+.sass-cache/
+.jekyll-metadata
+
+# Bundler
+.bundle/
+vendor/
+Gemfile.lock
+
+# Original client photos are local-only; generated editorial JPGs are tracked
+/images/incoming/*
+!/images/incoming/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

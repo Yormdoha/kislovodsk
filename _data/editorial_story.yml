@@ -1,0 +1,101 @@
+acts:
+  - id: hall
+    number: "I"
+    title: "Церемония"
+    place: "Самый важный момент"
+    intro: "День, в котором начинается ваша общая история."
+    tone: "warm"
+    scenes:
+      - type: column
+        photos: ["photo-02.jpg"]
+        alts: ["Свадебная фотография, кадр 02"]
+        note: "Момент, который хочется сохранить"
+      - type: bleed
+        photos: ["photo-03.jpg"]
+        alts: ["Свадебная фотография, кадр 03"]
+      - type: overlap
+        photos: ["photo-04.jpg", "photo-05.jpg"]
+        alts: ["Свадебная фотография, кадр 04", "Свадебная фотография, кадр 05"]
+        caption: "Начало вашей семейной истории"
+      - type: quiet
+        photos: ["photo-06.jpg"]
+        alts: ["Свадебная фотография, кадр 06"]
+
+  - id: after-ceremony
+    number: "II"
+    title: "После церемонии"
+    place: "Поздравления и объятия"
+    intro: "Улыбки, тёплые слова и люди, которые рядом."
+    tone: "light"
+    scenes:
+      - type: spread
+        photos: ["photo-07.jpg", "photo-08.jpg"]
+        alts: ["Свадебная фотография, кадр 07", "Свадебная фотография, кадр 08"]
+        caption: "Самые близкие рядом"
+      - type: bleed
+        photos: ["photo-09.jpg"]
+        alts: ["Свадебная фотография, кадр 09"]
+      - type: overlap
+        photos: ["photo-10.jpg", "photo-11.jpg"]
+        alts: ["Свадебная фотография, кадр 10", "Свадебная фотография, кадр 11"]
+        caption: "Первые мгновения после важного события"
+
+  - id: walk
+    number: "III"
+    title: "Прогулка"
+    place: "Свет и движение"
+    intro: "Немного воздуха, красивых мест и времени друг для друга."
+    tone: "green"
+    scenes:
+      - type: column
+        photos: ["photo-12.jpg"]
+        alts: ["Свадебная фотография, кадр 12"]
+        note: "В собственном ритме"
+      - type: spread
+        photos: ["photo-13.jpg", "photo-14.jpg"]
+        alts: ["Свадебная фотография, кадр 13", "Свадебная фотография, кадр 14"]
+      - type: bleed
+        photos: ["photo-15.jpg"]
+        alts: ["Свадебная фотография, кадр 15"]
+        caption: "Кадры вашей прогулки"
+      - type: quiet
+        photos: ["photo-16.jpg"]
+        alts: ["Свадебная фотография, кадр 16"]
+
+  - id: together
+    number: "IV"
+    title: "Вдвоём"
+    place: "Только ваша история"
+    intro: "Живые эмоции, взгляды и моменты, которые принадлежат только вам."
+    tone: "cream"
+    scenes:
+      - type: column
+        photos: ["photo-17.jpg"]
+        alts: ["Свадебная фотография, кадр 17"]
+        note: "Самые живые кадры не требуют постановки"
+      - type: overlap
+        photos: ["photo-18.jpg", "photo-19.jpg"]
+        alts: ["Свадебная фотография, кадр 18", "Свадебная фотография, кадр 19"]
+        caption: "Быть рядом — уже целая история"
+      - type: spread
+        photos: ["photo-20.jpg", "photo-21.jpg"]
+        alts: ["Свадебная фотография, кадр 20", "Свадебная фотография, кадр 21"]
+
+  - id: details
+    number: "V"
+    title: "Детали"
+    place: "То, что хочется сохранить"
+    intro: "Маленькие детали большого дня."
+    tone: "warm"
+    scenes:
+      - type: spread
+        photos: ["photo-22.jpg", "photo-23.jpg"]
+        alts: ["Свадебная фотография, кадр 22", "Свадебная фотография, кадр 23"]
+        caption: "Красота в деталях"
+      - type: quiet
+        photos: ["photo-24.jpg"]
+        alts: ["Свадебная фотография, кадр 24"]
+      - type: bleed
+        photos: ["photo-25.jpg"]
+        alts: ["Свадебная фотография, кадр 25"]
+        caption: "И то, что останется с вами"

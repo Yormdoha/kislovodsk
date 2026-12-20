@@ -1,0 +1,227 @@
+[
+  {
+    "index": 1,
+    "name": "photo-01.jpg",
+    "full": "/images/editorial/fulls/photo-01.jpg",
+    "thumb": "/images/editorial/thumbs/photo-01.jpg",
+    "width": 1100,
+    "height": 1600,
+    "alt": "Свадебная фотография, кадр 01"
+  },
+  {
+    "index": 2,
+    "name": "photo-02.jpg",
+    "full": "/images/editorial/fulls/photo-02.jpg",
+    "thumb": "/images/editorial/thumbs/photo-02.jpg",
+    "width": 1100,
+    "height": 1600,
+    "alt": "Свадебная фотография, кадр 02"
+  },
+  {
+    "index": 3,
+    "name": "photo-03.jpg",
+    "full": "/images/editorial/fulls/photo-03.jpg",
+    "thumb": "/images/editorial/thumbs/photo-03.jpg",
+    "width": 1100,
+    "height": 1600,
+    "alt": "Свадебная фотография, кадр 03"
+  },
+  {
+    "index": 4,
+    "name": "photo-04.jpg",
+    "full": "/images/editorial/fulls/photo-04.jpg",
+    "thumb": "/images/editorial/thumbs/photo-04.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 04"
+  },
+  {
+    "index": 5,
+    "name": "photo-05.jpg",
+    "full": "/images/editorial/fulls/photo-05.jpg",
+    "thumb": "/images/editorial/thumbs/photo-05.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 05"
+  },
+  {
+    "index": 6,
+    "name": "photo-06.jpg",
+    "full": "/images/editorial/fulls/photo-06.jpg",
+    "thumb": "/images/editorial/thumbs/photo-06.jpg",
+    "width": 1100,
+    "height": 1600,
+    "alt": "Свадебная фотография, кадр 06"
+  },
+  {
+    "index": 7,
+    "name": "photo-07.jpg",
+    "full": "/images/editorial/fulls/photo-07.jpg",
+    "thumb": "/images/editorial/thumbs/photo-07.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 07"
+  },
+  {
+    "index": 8,
+    "name": "photo-08.jpg",
+    "full": "/images/editorial/fulls/photo-08.jpg",
+    "thumb": "/images/editorial/thumbs/photo-08.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 08"
+  },
+  {
+    "index": 9,
+    "name": "photo-09.jpg",
+    "full": "/images/editorial/fulls/photo-09.jpg",
+    "thumb": "/images/editorial/thumbs/photo-09.jpg",
+    "width": 1100,
+    "height": 1600,
+    "alt": "Свадебная фотография, кадр 09"
+  },
+  {
+    "index": 10,
+    "name": "photo-10.jpg",
+    "full": "/images/editorial/fulls/photo-10.jpg",
+    "thumb": "/images/editorial/thumbs/photo-10.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 10"
+  },
+  {
+    "index": 11,
+    "name": "photo-11.jpg",
+    "full": "/images/editorial/fulls/photo-11.jpg",
+    "thumb": "/images/editorial/thumbs/photo-11.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 11"
+  },
+  {
+    "index": 12,
+    "name": "photo-12.jpg",
+    "full": "/images/editorial/fulls/photo-12.jpg",
+    "thumb": "/images/editorial/thumbs/photo-12.jpg",
+    "width": 1100,
+    "height": 1600,
+    "alt": "Свадебная фотография, кадр 12"
+  },
+  {
+    "index": 13,
+    "name": "photo-13.jpg",
+    "full": "/images/editorial/fulls/photo-13.jpg",
+    "thumb": "/images/editorial/thumbs/photo-13.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 13"
+  },
+  {
+    "index": 14,
+    "name": "photo-14.jpg",
+    "full": "/images/editorial/fulls/photo-14.jpg",
+    "thumb": "/images/editorial/thumbs/photo-14.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 14"
+  },
+  {
+    "index": 15,
+    "name": "photo-15.jpg",
+    "full": "/images/editorial/fulls/photo-15.jpg",
+    "thumb": "/images/editorial/thumbs/photo-15.jpg",
+    "width": 1100,
+    "height": 1600,
+    "alt": "Свадебная фотография, кадр 15"
+  },
+  {
+    "index": 16,
+    "name": "photo-16.jpg",
+    "full": "/images/editorial/fulls/photo-16.jpg",
+    "thumb": "/images/editorial/thumbs/photo-16.jpg",
+    "width": 1100,
+    "height": 1600,
+    "alt": "Свадебная фотография, кадр 16"
+  },
+  {
+    "index": 17,
+    "name": "photo-17.jpg",
+    "full": "/images/editorial/fulls/photo-17.jpg",
+    "thumb": "/images/editorial/thumbs/photo-17.jpg",
+    "width": 1100,
+    "height": 1600,
+    "alt": "Свадебная фотография, кадр 17"
+  },
+  {
+    "index": 18,
+    "name": "photo-18.jpg",
+    "full": "/images/editorial/fulls/photo-18.jpg",
+    "thumb": "/images/editorial/thumbs/photo-18.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 18"
+  },
+  {
+    "index": 19,
+    "name": "photo-19.jpg",
+    "full": "/images/editorial/fulls/photo-19.jpg",
+    "thumb": "/images/editorial/thumbs/photo-19.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 19"
+  },
+  {
+    "index": 20,
+    "name": "photo-20.jpg",
+    "full": "/images/editorial/fulls/photo-20.jpg",
+    "thumb": "/images/editorial/thumbs/photo-20.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 20"
+  },
+  {
+    "index": 21,
+    "name": "photo-21.jpg",
+    "full": "/images/editorial/fulls/photo-21.jpg",
+    "thumb": "/images/editorial/thumbs/photo-21.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 21"
+  },
+  {
+    "index": 22,
+    "name": "photo-22.jpg",
+    "full": "/images/editorial/fulls/photo-22.jpg",
+    "thumb": "/images/editorial/thumbs/photo-22.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 22"
+  },
+  {
+    "index": 23,
+    "name": "photo-23.jpg",
+    "full": "/images/editorial/fulls/photo-23.jpg",
+    "thumb": "/images/editorial/thumbs/photo-23.jpg",
+    "width": 1600,
+    "height": 1100,
+    "alt": "Свадебная фотография, кадр 23"
+  },
+  {
+    "index": 24,
+    "name": "photo-24.jpg",
+    "full": "/images/editorial/fulls/photo-24.jpg",
+    "thumb": "/images/editorial/thumbs/photo-24.jpg",
+    "width": 1100,
+    "height": 1600,
+    "alt": "Свадебная фотография, кадр 24"
+  },
+  {
+    "index": 25,
+    "name": "photo-25.jpg",
+    "full": "/images/editorial/fulls/photo-25.jpg",
+    "thumb": "/images/editorial/thumbs/photo-25.jpg",
+    "width": 1100,
+    "height": 1600,
+    "alt": "Свадебная фотография, кадр 25"
+  }
+]
