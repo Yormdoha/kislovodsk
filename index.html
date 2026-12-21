@@ -6,53 +6,50 @@ layout: null
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f7f5ef">
-  <meta name="description" content="{{ site.wedding.description | escape }}">
-  <meta name="author" content="{{ site.wedding.partner_one | append: ' & ' | append: site.wedding.partner_two | escape }}">
-
+  <meta name="theme-color" content="#f4efe6">
+  <meta name="description" content="{{ site.description | escape }}">
+  <meta name="author" content="{{ site.author | escape }}">
   <title>{{ site.title | escape }}</title>
   <link rel="canonical" href="{{ '/' | absolute_url }}">
 
-  <!-- Site icons -->
   <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/favicon.png' | relative_url }}">
   <link rel="shortcut icon" href="{{ '/favicon.ico' | relative_url }}">
   <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png' | relative_url }}">
 
-  <!-- Link previews for messengers and social networks -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="{{ site.title | escape }}">
   <meta property="og:title" content="{{ site.title | escape }}">
-  <meta property="og:description" content="{{ site.wedding.description | escape }}">
+  <meta property="og:description" content="{{ site.description | escape }}">
   <meta property="og:url" content="{{ '/' | absolute_url }}">
-  <meta property="og:image" content="{{ '/assets/images/og-wedding.jpg' | absolute_url }}">
-  <meta property="og:image:secure_url" content="{{ '/assets/images/og-wedding.jpg' | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/images/og-trip.jpg' | absolute_url }}">
+  <meta property="og:image:secure_url" content="{{ '/assets/images/og-trip.jpg' | absolute_url }}">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="{{ site.title | escape }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ site.title | escape }}">
-  <meta name="twitter:description" content="{{ site.wedding.description | escape }}">
-  <meta name="twitter:image" content="{{ '/assets/images/og-wedding.jpg' | absolute_url }}">
+  <meta name="twitter:description" content="{{ site.description | escape }}">
+  <meta name="twitter:image" content="{{ '/assets/images/og-trip.jpg' | absolute_url }}">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://unpkg.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="{{ '/images/editorial/thumbs/photo-01.jpg' | relative_url }}" fetchpriority="high">
-  <link rel="stylesheet" href="{{ '/assets/css/editorial-story-v2.css' | relative_url }}?v=7">
+  <link rel="preload" as="image" href="{{ '/images/editorial/thumbs/' | append: site.cover_photo | relative_url }}" fetchpriority="high">
+  <link rel="stylesheet" href="{{ '/assets/css/editorial-story-v2.css' | relative_url }}?v=trip-1">
   <link rel="stylesheet" href="https://unpkg.com/photoswipe@5.4.4/dist/photoswipe.css">
 </head>
 <body class="story-v2-page">
   {% assign photos = site.data.editorial_gallery %}
-  {% assign cover = photos | where: "name", "photo-01.jpg" | first %}
+  {% assign cover = photos | where: "name", site.cover_photo | first %}
 
   <div class="story-v2-shell">
     <header class="story-masthead" id="story-masthead">
-      <a class="story-wordmark" href="#top" aria-label="{{ site.title | escape }}">{{ site.wedding.partner_one | escape }} <i>&amp;</i> {{ site.wedding.partner_two | escape }}</a>
-      <nav class="story-nav" aria-label="Главы свадебной истории. Список можно прокручивать по горизонтали.">
+      <a class="story-wordmark" href="#top" aria-label="{{ site.title | escape }}">{{ site.title | escape }}</a>
+      <nav class="story-nav" aria-label="Главы путевого дневника. Список можно прокручивать по горизонтали.">
         {% for act in site.data.editorial_story.acts %}
           <a href="#act-{{ act.id }}">{{ act.title | escape }}</a>
         {% endfor %}
@@ -67,25 +64,23 @@ layout: null
       <div id="story-gallery-v2">
         <section class="story-cover" aria-labelledby="story-title">
           <div class="story-cover-copy">
-            <p class="story-eyebrow">Свадебная история · Один особенный день</p>
-            <p class="story-cover-date"><time datetime="{{ site.wedding.iso_date | escape }}">{{ site.wedding.date | escape }}</time></p>
-            <h1 id="story-title">{{ site.wedding.partner_one | escape }} <em>&amp;</em><br><span>{{ site.wedding.partner_two | escape }}</span></h1>
-            <p class="story-cover-lead">История, которую хочется не просто посмотреть — к которой хочется возвращаться.</p>
-            <a class="story-continue" href="#story-prologue">Начать историю <span aria-hidden="true">↓</span></a>
-            <p class="story-cover-signature">Сохранено в фотографиях</p>
+            <p class="story-eyebrow">{{ site.cover_eyebrow | escape }}</p>
+            <h1 id="story-title">{{ site.cover_title_first | escape }}<br><span>{{ site.cover_title_second | escape }}</span></h1>
+            <p class="story-cover-lead">{{ site.cover_lead | escape }}</p>
+            <a class="story-continue" href="#story-prologue">{{ site.continue_label | escape }} <span aria-hidden="true">↓</span></a>
+            <p class="story-cover-signature">{{ site.cover_signature | escape }}</p>
           </div>
           {% if cover %}
-            {% capture cover_caption %}{{ site.wedding.partner_one }} & {{ site.wedding.partner_two }}{% endcapture %}
-            {% include editorial-story-photo.html photo=cover figure_class="story-cover-figure" alt="Обложка свадебного альбома" loading="eager" priority="high" caption=cover_caption %}
+            {% include editorial-story-photo.html photo=cover figure_class="story-cover-figure" alt=site.cover_alt loading="eager" priority="high" caption=site.cover_caption %}
           {% else %}
-            <div class="story-cover-missing">Не найдена обложка photo-01.jpg</div>
+            <div class="story-cover-missing">Не найдена обложка {{ site.cover_photo | escape }}</div>
           {% endif %}
-          <span class="story-cover-side-note" aria-hidden="true">{{ site.wedding.partner_one | escape }} &amp; {{ site.wedding.partner_two | escape }} · фотоальбом</span>
+          <span class="story-cover-side-note" aria-hidden="true">{{ site.title | escape }} · фотоальбом</span>
         </section>
 
         <section class="story-prologue" id="story-prologue">
-          <span class="story-eyebrow">Свет · Люди · Чувства</span>
-          <p>Не удерживать каждый миг. Сохранить главное — то, что останется с вами.</p>
+          <span class="story-eyebrow">{{ site.prologue_label | escape }}</span>
+          <p>{{ site.prologue_text | escape }}</p>
         </section>
 
         {% for act in site.data.editorial_story.acts %}
@@ -128,9 +123,9 @@ layout: null
       </div>
 
       <section class="story-ending">
-        <p class="story-eyebrow">И это только начало</p>
-        <h2>С любовью <em>навсегда</em></h2>
-        <p>{{ site.wedding.partner_one | escape }} и {{ site.wedding.partner_two | escape }}</p>
+        <p class="story-eyebrow">{{ site.ending_eyebrow | escape }}</p>
+        <h2>{{ site.ending_title | escape }} <em>{{ site.ending_emphasis | escape }}</em></h2>
+        <p>{{ site.ending_text | escape }}</p>
         {% if site.downloads_url and site.downloads_url != "" %}
           <a class="story-ending-download" href="{{ site.downloads_url | escape }}" target="_blank" rel="noopener noreferrer">Скачать все фотографии <span aria-hidden="true">↗</span></a>
         {% endif %}
@@ -139,11 +134,11 @@ layout: null
     </main>
 
     <footer class="story-footer">
-      <span>{{ site.wedding.partner_one | escape }} &amp; {{ site.wedding.partner_two | escape }}</span>
-      <span>Свадебная история · {{ site.wedding.date | escape }}</span>
+      <span>{{ site.title | escape }}</span>
+      <span>{{ site.footer_note | escape }}</span>
     </footer>
   </div>
 
-  <script src="{{ '/assets/js/editorial-story-v2.js' | relative_url }}?v=7" defer></script>
+  <script src="{{ '/assets/js/editorial-story-v2.js' | relative_url }}?v=trip-1" defer></script>
 </body>
 </html>

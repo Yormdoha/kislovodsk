@@ -1,11 +1,11 @@
 :root {
   color-scheme: light;
-  --paper: #f7f5ef;
-  --paper-warm: #f1ece3;
-  --paper-cool: #eff1eb;
-  --ink: #292722;
-  --muted: #6b645a;
-  --accent: #876b53;
+  --paper: #f4efe6;
+  --paper-warm: #eee8dd;
+  --paper-cool: #eef0e9;
+  --ink: #232a26;
+  --muted: #667064;
+  --accent: #4f6b4a;
   --line: #d9d3c8;
   --edge: clamp(20px, 5vw, 82px);
   --serif: "Cormorant Garamond", "Iowan Old Style", "Times New Roman", serif;
@@ -27,7 +27,7 @@ body.story-v2-page {
   display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center; gap: clamp(18px, 2.8vw, 44px);
   position: sticky; top: 0; z-index: 30;
-  background: rgba(247,245,239,.94); border-bottom: 1px solid rgba(217,211,200,.78);
+  background: rgba(244,239,230,.94); border-bottom: 1px solid rgba(185,178,165,.65);
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
 }
 .story-wordmark { white-space: nowrap; font: 400 27px/1 var(--serif); letter-spacing: -.04em; }
@@ -140,7 +140,7 @@ body.story-v2-page {
 .story-photo-missing { padding: 24px; color: #9c3d32; background: #f5e9e5; }
 
 /* Ending */
-.story-ending { padding: clamp(72px, 9vw, 128px) var(--edge) clamp(56px, 6vw, 82px); text-align: center; background: #eae5dc; }
+.story-ending { padding: clamp(72px, 9vw, 128px) var(--edge) clamp(56px, 6vw, 82px); text-align: center; background: #eee8dd; }
 .story-ending h2 { margin: 18px 0 10px; font: 400 clamp(58px, 8vw, 112px)/.95 var(--serif); letter-spacing: -.06em; }
 .story-ending h2 em { color: var(--accent); font-weight: 300; }
 .story-ending > p:not(.story-eyebrow) { margin: 12px 0 27px; color: var(--muted); font: 24px var(--serif); }
